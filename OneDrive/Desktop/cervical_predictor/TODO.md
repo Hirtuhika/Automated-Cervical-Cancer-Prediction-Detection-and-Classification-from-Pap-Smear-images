@@ -1,0 +1,3 @@
+- [x] Remove duplicate import statements in cervical_app/views.py
+- [x] Test the application to ensure no import errors
+- [x] Fix model directory and loading inconsistencies in views.py
